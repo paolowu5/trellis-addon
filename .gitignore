@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Blender
+*.blend
+*.blend1
+*.blend2
+
+# Temp / output
+*.glb
+*.tmp
+trellis_output.*
+*.bat
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+*.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
